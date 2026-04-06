@@ -1,0 +1,396 @@
+{
+  "signals": {
+    "businessType": "local-service",
+    "segment": "automotivo",
+    "subsegments": [
+      "urgencia",
+      "confianca",
+      "pratico"
+    ],
+    "salesModel": "urgency-trust",
+    "customerIntent": "resolver-urgente",
+    "decisionSpeed": 0.9,
+    "trustNeed": 0.7000000000000001,
+    "visualWeight": 0.4,
+    "bookingNeed": false,
+    "catalogNeed": false,
+    "locationNeed": true,
+    "socialProofNeed": 0.85,
+    "urgencyProfile": 0.9,
+    "digitalMaturity": "baixa",
+    "toneHints": [
+      "direto",
+      "confiavel",
+      "tecnico"
+    ],
+    "evidence": [
+      {
+        "type": "confirmed",
+        "source": "segment-match",
+        "detail": "Nicho \"mecanica\" matched → automotivo"
+      },
+      {
+        "type": "confirmed",
+        "source": "google-rating",
+        "detail": "5★ (111 avaliações)"
+      },
+      {
+        "type": "confirmed",
+        "source": "lead-data",
+        "detail": "Cidade: Barueri"
+      }
+    ],
+    "unknowns": [
+      "no-digital-presence",
+      "ia-diagnosis-missing"
+    ],
+    "lifestyleSignal": 0.05,
+    "luxurySignal": 0.05,
+    "urgencySignal": 0.9
+  },
+  "profile": {
+    "primarySegment": "automotivo",
+    "secondarySegments": [
+      "urgencia",
+      "confianca",
+      "pratico"
+    ],
+    "businessMode": "local-service",
+    "audience": [
+      "motoristas",
+      "frota-comercial"
+    ],
+    "customerMindset": [
+      "preciso-agora",
+      "sem-tempo",
+      "preciso-confiar",
+      "quero-referencias"
+    ],
+    "purchaseContext": [
+      "emergencia",
+      "necessidade-imediata"
+    ],
+    "decisionDynamics": {
+      "speed": "rapida",
+      "frictionTolerance": "alta",
+      "trustBarrier": "alto"
+    },
+    "commercialNeeds": {
+      "booking": false,
+      "whatsapp": true,
+      "catalog": false,
+      "location": true,
+      "reviews": true,
+      "proof": true
+    },
+    "brandVibe": [
+      "pratico",
+      "direto",
+      "eficiente"
+    ],
+    "visualDirectionHints": [
+      "clean",
+      "cores-frias-ou-neutras",
+      "certificacoes-visiveis",
+      "cta-acima-fold",
+      "cor-quente-cta",
+      "layout-simples"
+    ],
+    "copyDirectionHints": [
+      "frases-curtas",
+      "acao-imediata",
+      "dados-concretos",
+      "depoimentos",
+      "credenciais"
+    ],
+    "ctaDirectionHints": [
+      "resolver-agora",
+      "orcamento-rapido"
+    ],
+    "antiPatterns": [
+      "visual-premium-luxo",
+      "paleta-clean-pastel",
+      "booking-salon"
+    ]
+  },
+  "direction": {
+    "theme": {
+      "paletteMode": "bold-action",
+      "contrastLevel": "high",
+      "density": "compact",
+      "visualTemperature": "neutral",
+      "preferredMood": [
+        "pratico",
+        "direto",
+        "eficiente"
+      ]
+    },
+    "hero": {
+      "style": "bold-direct",
+      "emphasis": "trust",
+      "headlineMode": "problem-solution",
+      "subheadlineMode": "benefit-direct",
+      "backgroundDirection": "subtle-gradient",
+      "ctaPriority": "urgency-contact"
+    },
+    "imagery": {
+      "focus": [
+        "oficina",
+        "veiculos",
+        "equipe-trabalho",
+        "ferramentas"
+      ],
+      "avoid": [
+        "lifestyle",
+        "premium-luxo",
+        "clean-pastel"
+      ],
+      "style": "clean-bright",
+      "realismLevel": "high-preference-real-photos"
+    },
+    "sections": {
+      "priorityOrder": [
+        "hero",
+        "sobre",
+        "avaliacoes",
+        "contato",
+        "faq",
+        "servicos",
+        "stats",
+        "cta-final",
+        "galeria"
+      ],
+      "include": {
+        "hero": true,
+        "sobre": true,
+        "avaliacoes": true,
+        "contato": true,
+        "faq": true,
+        "servicos": true,
+        "stats": true,
+        "cta-final": true,
+        "galeria": true
+      },
+      "exclude": {}
+    },
+    "proof": {
+      "emphasis": "heavy",
+      "type": "authority-credentials"
+    },
+    "conversion": {
+      "primaryCta": "Resolver Agora",
+      "secondaryCta": "Ver Orçamento",
+      "contactStrategy": "urgency-whatsapp",
+      "formMode": "detailed"
+    },
+    "copy": {
+      "tone": "direto-objetivo",
+      "sentenceStyle": "short-punchy",
+      "persuasionMode": "proof-authority",
+      "avoid": []
+    }
+  },
+  "applied": {
+    "overrides": [
+      "palette:bold-action",
+      "imagery:automotivo",
+      "assets:fallback-only",
+      "content:automotivo",
+      "cta:Resolver Agora",
+      "enriched:lead-specifics"
+    ],
+    "palette": {
+      "mode": "bold-action",
+      "bg": "#0a0a0a",
+      "primary": "#f97316",
+      "accent": "#ea580c",
+      "text": "#f5f5f5"
+    },
+    "imagery": {
+      "segment": "automotivo",
+      "heroImg": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1920&q=80&auto=fo...",
+      "aboutImg": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=900&q=80&auto=for...",
+      "heroSource": "segment-fallback",
+      "aboutSource": "segment-fallback",
+      "gallerySource": "segment-fallback",
+      "galleryRealCount": 0,
+      "logoSource": "generated-initial",
+      "logoUrl": null
+    },
+    "assets": {
+      "resolved": true,
+      "applied": false,
+      "changes": [],
+      "meta": {
+        "websiteFetched": false,
+        "websiteError": null,
+        "googleMapsImages": 0,
+        "instagramAvailable": false,
+        "websiteUrl": null
+      }
+    },
+    "cta": {
+      "primary": "Resolver Agora",
+      "secondary": "Ver Orçamento"
+    },
+    "sectionOrder": [
+      "hero",
+      "sobre",
+      "avaliacoes",
+      "contato",
+      "faq",
+      "servicos",
+      "stats",
+      "cta-final",
+      "galeria"
+    ],
+    "sectionLabelsSource": "automotivo",
+    "contentSource": "automotivo",
+    "tagline": {
+      "source": "dynamic-builder",
+      "value": "Atendimento rápido, preço justo e resultado com garantia. A Mec7 Oficina Mecânica em Barueri resolve"
+    },
+    "iaInfluence": false,
+    "iaFields": null,
+    "enrichment": {
+      "hasLeadData": true,
+      "leadFlags": {
+        "hasAvaliacao": true,
+        "hasDescricao": false,
+        "hasHorarios": false,
+        "hasEndereco": true,
+        "hasInstagram": false,
+        "hasWebsite": false
+      },
+      "nameTokens": [],
+      "reviewsSource": "enriched-specific",
+      "heroHeadlineSource": "sales-angle",
+      "subheadlineSource": "enriched-specific",
+      "aboutSource": "businessMode",
+      "iaEnriched": false,
+      "siteContext": "new-creation"
+    }
+  },
+  "audit": {
+    "businessPersona": {
+      "empresa": "Mec7 Oficina Mecânica",
+      "segment": "automotivo",
+      "businessMode": "local-service",
+      "traits": [
+        "prático/direto"
+      ],
+      "tone": "direto-objetivo",
+      "brandVibe": [
+        "pratico",
+        "direto",
+        "eficiente"
+      ],
+      "audience": [
+        "motoristas",
+        "frota-comercial"
+      ],
+      "customerMindset": [
+        "preciso-agora",
+        "sem-tempo",
+        "preciso-confiar",
+        "quero-referencias"
+      ],
+      "salesModel": "urgency-trust",
+      "visualPersonality": "bold-action",
+      "heroStyle": "bold-direct",
+      "summary": "Mec7 Oficina Mecânica é um negócio tipo \"local-service\" no segmento \"automotivo\". Persona: prático/direto. Tom: direto-objetivo. Público: motoristas, frota-comercial."
+    },
+    "specificityMarkers": {
+      "heroHeadline": "segment-specific",
+      "heroSubheadline": "business-specific",
+      "ctaPrimary": "Resolver Agora",
+      "ctaPrimarySource": "signal:urgency",
+      "ctaSecondary": "Ver Orçamento",
+      "reviews": "segment+business-specific",
+      "aboutParagraph": "businessMode:local-service",
+      "services": "segment:automotivo",
+      "faq": "segment:automotivo+location-faq",
+      "palette": "direction:bold-action",
+      "imagery": "segment:automotivo",
+      "stats": "lead-data-enriched",
+      "sectionLabels": "segment:automotivo",
+      "sectionOrder": "direction-weighted",
+      "tagline": "dynamic-builder",
+      "_score": "15/15",
+      "_pct": "100%"
+    },
+    "heroRationale": {
+      "headlineMode": "problem-solution",
+      "headlineSource": "sales-angle-function",
+      "headlineValue": "Problema com o carro? A Mec7 Oficina Mecânica resolve.",
+      "subheadlineSource": "enrichWithLeadSpecifics",
+      "emphasis": "trust",
+      "style": "bold-direct",
+      "why": "urgencySignal > 0.7 → hero bold-direct para ação imediata. headline mode problem-solution: cliente chega com urgência. salesAngle fornece headline por segmento."
+    },
+    "ctaRationale": {
+      "primaryCta": "Resolver Agora",
+      "secondaryCta": "Ver Orçamento",
+      "contactStrategy": "urgency-whatsapp",
+      "why": "urgencySignal > 0.7 → CTA de urgência/resolver agora."
+    },
+    "proofRationale": {
+      "emphasis": "heavy",
+      "type": "authority-credentials",
+      "reviewsSource": "segment-templates-with-business-data",
+      "hasRealRating": true,
+      "ratingUsed": 5,
+      "why": "socialProofNeed + trustNeed altos → ênfase pesada em prova social. avaliação real (5★) injeta credibilidade nos stats e reviews. tipo autoridade: negócio precisa de credenciais (saúde, jurídico)."
+    },
+    "copyRationale": {
+      "tone": "direto-objetivo",
+      "sentenceStyle": "short-punchy",
+      "persuasionMode": "proof-authority",
+      "avoid": [],
+      "aboutSource": "businessMode:local-service",
+      "why": "urgencySignal > 0.7 → tom direto e objetivo, frases curtas. persuasão por prova/autoridade — dados concretos e credenciais."
+    },
+    "why_this_business_is_not_generic": {
+      "reasons": [
+        "Subtítulo construído com dados reais do lead (avaliação, cidade, modo de negócio)",
+        "Reviews mencionam \"Mec7 Oficina Mecânica\" por nome, não são genéricos",
+        "Stats usam avaliação real: 5★ (111 avaliações)",
+        "FAQ inclui localização real: R. José Roberto Berti Biziko, 66 - Jardim Santa Monica, Barueri - SP, 06434-245, Brasil, Jardim Santa Monica, Barueri"
+      ],
+      "specificFieldCount": 15,
+      "totalFields": 15,
+      "verdict": "altamente específico"
+    },
+    "fieldProvenance": {
+      "fromLead": [
+        "empresa",
+        "nicho",
+        "cidade",
+        "telefone",
+        "avaliacao",
+        "numero_avaliacoes",
+        "endereco",
+        "bairro"
+      ],
+      "fromCRM": [],
+      "fromIA": [],
+      "inferred": [
+        "segment:automotivo",
+        "businessMode:local-service",
+        "paletteMode:bold-action",
+        "heroStyle:bold-direct",
+        "copyTone:direto-objetivo",
+        "salesModel:urgency-trust",
+        "contactStrategy:urgency-whatsapp",
+        "sectionOrder:weighted-by-signals"
+      ],
+      "summary": {
+        "lead": 8,
+        "crm": 0,
+        "ia": 0,
+        "inferred": 8,
+        "total": 16
+      }
+    }
+  }
+}
